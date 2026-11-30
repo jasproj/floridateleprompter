@@ -1,5 +1,6 @@
 ---
 layout: default
+canonical_url: "https://floridateleprompter.com/"
 title: "Tampa Teleprompter Rental & Professional Services | Local Expert Operators"
 description: "Based right here in Tampa Bay, Florida Teleprompter has been providing professional teleprompter services to Tampa events, corporate communications, and…"
 ---
